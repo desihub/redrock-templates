@@ -2,7 +2,7 @@
 
 ## Version 0.10.2 (unreleased)
 
-* No changes yet.
+* Add new V1.2 QSO-HIZ template, see PR [#17](https://github.com/desihub/redrock-templates/pull/17) for full details on methodology.
 
 ## Version 0.10.1 (2026-09-17)
 
