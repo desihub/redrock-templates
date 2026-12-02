@@ -1,17 +1,21 @@
 # redrock-templates
 
-## Version 0.10.2 (unreleased)
+## Version 0.11.1 (unreleased)
 
-* Add new V1.2 QSO-HIZ template, see PR [#17](https://github.com/desihub/redrock-templates/pull/17) for full details on methodology.
+* No changes yet.
+
+## Version 0.11.0 (2026-12-02)
+
+* Add new QSO-HIZ-v1.2 template, see PR [#17](https://github.com/desihub/redrock-templates/pull/17) for full details on methodology.
 
 ## Version 0.10.1 (2026-09-17)
 
-* add matterhorn and nevis template txt files;
+* Add matterhorn and nevis template txt files;
   templates themselves are unchanged (PR [#16](https://github.com/desihub/redrock-templates/pull/16)).
 
 ## Version 0.10.0 (2026-03-18)
 
-* Shift QSO-LOZ template to correct redshift bias, PR [#14](https://github.com/desihub/redrock-templates/pull/10)
+* QSO-LOZ-v1.1 template wavelength shifted from v1.0 to correct redshift bias, PR [#14](https://github.com/desihub/redrock-templates/pull/14)
 
 ## Version 0.9.1 (2025-03-14)
 
